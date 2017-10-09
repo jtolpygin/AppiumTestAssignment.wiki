@@ -17,4 +17,10 @@ Click the “View” tab on File Explorer’s ribbon and click the “Hidden ite
 1. Download the latest Java JDK [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
  (accept the license agreement first). 
 1. Set 'JAVA_HOME’ to be your JDK path. The bin in that directory should be added to your PATH variable.
-1. Install the [Android SDK](http://developer.android.com/sdk/index.html). Set the ANDROID_HOME environment variable to be your Android SDK path and add the tools and platform-tools folders to your PATH variable.
+1. Download and Install the [Android SDK](http://developer.android.com/sdk/index.html). Set the ANDROID_HOME environment variable to be your Android SDK path and add the tools and platform-tools folders to your PATH variable.
+![](https://i.imgur.com/HMaem3q.png)
+1. Open Android Studio and launch Andoid Virtual Device Manager*(AVD Manager).
+![](https://i.imgur.com/0GJD1OC.png)
+1. Create new Virtual device. I use Google Pixel 5" (Android 7.1.1 Nougat, API Level 25).
+![](https://i.imgur.com/4r6L20Z.png)
+1. Launch this AVD in the emulator.
