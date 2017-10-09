@@ -24,3 +24,11 @@ Click the “View” tab on File Explorer’s ribbon and click the “Hidden ite
 1. Create new Virtual device. I use Google Pixel 5" (Android 7.1.1 Nougat, API Level 25).
 ![](https://i.imgur.com/4r6L20Z.png)
 1. Launch this AVD in the emulator.
+1. Download and Install [Appium](http://appium.io/).
+1. Start server with simple parameters.
+![](https://i.imgur.com/VDwpVvw.png)
+![](https://i.imgur.com/mbg73zU.png)
+1. Open Command Prompt and verify that you have [ADB](https://developer.android.com/studio/command-line/adb.html) connection with your virtual Android device.
+Use command _adb devices -l_
+![](https://i.imgur.com/aBGnnja.png)
+
