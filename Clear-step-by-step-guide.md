@@ -31,4 +31,5 @@ Click the “View” tab on File Explorer’s ribbon and click the “Hidden ite
 1. Open Command Prompt and verify that you have [ADB](https://developer.android.com/studio/command-line/adb.html) connection with your virtual Android device.
 Use command _adb devices -l_
 ![](https://i.imgur.com/aBGnnja.png)
+1. Clone or Download my solution from [Git repository](https://github.com/jtolpygin/AppiumTestAssignment.git). Open it at Visual Studio. Build and execute test scenarios.
 
