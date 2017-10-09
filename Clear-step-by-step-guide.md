@@ -32,4 +32,8 @@ Click the “View” tab on File Explorer’s ribbon and click the “Hidden ite
 Use command _adb devices -l_
 ![](https://i.imgur.com/aBGnnja.png)
 1. Clone or Download my solution from [Git repository](https://github.com/jtolpygin/AppiumTestAssignment.git). Open it at Visual Studio. Build and execute test scenarios.
+***
+* To execute automation on physical devices enable _developers mode_.
+* Plug your phone with USB cable and check USB debugging mode - must be turned ON.
+> I use APK Info for set testing app capabilities. APK Info for Android is a simple utility that allows you to view detailed information on all applications installed on your Android device.
 
