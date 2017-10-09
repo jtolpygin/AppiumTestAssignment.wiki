@@ -1,1 +1,20 @@
-Welcome to the AppiumTestAssignment wiki!
+# Welcome to the AppiumTestAssignment wiki!
+
+Tools which I use:
+* [Visual Studio Professional 2013](https://www.visualstudio.com/downloads/)
+* [Android Studio 2.3.3](https://developer.android.com/studio/index.html)
+* [Appium](http://appium.io/)
+
+## Additional setup for Android automation testing.
+**Preparation**
+> Windows hides many files and folders by default, preventing users from deleting or modifying files they shouldn’t touch. But you can make Windows show these hidden files by changing a single setting.
+Click the “View” tab on File Explorer’s ribbon and click the “Hidden items” checkbox in the Show/hide section. File Explorer will immediately show hidden files and will remember this setting until you change it.
+
+![](https://www.howtogeek.com/wp-content/uploads/2017/03/img_58b9e54560731.png)
+***
+
+
+1. Download the latest Java JDK [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+ (accept the license agreement first). 
+1. Set 'JAVA_HOME’ to be your JDK path. The bin in that directory should be added to your PATH variable.
+1. Install the [Android SDK](http://developer.android.com/sdk/index.html). Set the ANDROID_HOME environment variable to be your Android SDK path and add the tools and platform-tools folders to your PATH variable.
